@@ -286,18 +286,18 @@
 
             <!-- Profile Portrait + Heading Row -->
             <div class="flex flex-col sm:flex-row sm:items-center gap-6">
-              <!-- Dedicated Profile Picture Slot: Place your photo at /public/images/profile.jpg on Vercel -->
+              <!-- Dedicated Profile Picture Slot: Place your photo at /public/images/image1.jpg on Vercel -->
               <div class="relative group w-28 h-28 sm:w-36 sm:h-36 shrink-0">
                 <div class="w-full h-full rounded-3xl overflow-hidden border-2 border-slate-200 bg-slate-100 shadow-md relative">
                   <img
                     id="hero-profile-img"
-                    src="/images/profile.jpg"
+                    src="/images/image1.jpg"
                     alt="Karim Mohamed Shamel Abdel Fattah EL-Kady (Karim Shamel)"
                     class="w-full h-full object-cover hidden"
                     onload="this.classList.remove('hidden'); document.getElementById('hero-profile-placeholder').classList.add('hidden');"
                     onerror="this.classList.add('hidden'); document.getElementById('hero-profile-placeholder').classList.remove('hidden');"
                   />
-                  <!-- Clean Default Portrait Placeholder (shown automatically until /images/profile.jpg is added or previewed) -->
+                  <!-- Clean Default Portrait Placeholder (shown automatically until /images/image1.jpg is added or previewed) -->
                   <div
                     id="hero-profile-placeholder"
                     class="w-full h-full bg-gradient-to-br from-aerospace-800 via-aerospace-600 to-blue-500 text-white flex flex-col items-center justify-center p-2 text-center"
@@ -377,7 +377,7 @@
                 <div class="w-12 h-12 rounded-2xl overflow-hidden bg-gradient-to-br from-aerospace-800 to-aerospace-600 text-white font-bold text-lg flex items-center justify-center shrink-0 shadow-sm">
                   <img
                     id="card-profile-img"
-                    src="/images/profile.jpg"
+                    src="/images/image1.jpg"
                     alt="Karim Shamel"
                     class="w-full h-full object-cover hidden"
                     onload="this.classList.remove('hidden'); document.getElementById('card-profile-initials').classList.add('hidden');"
@@ -469,7 +469,7 @@
             <div class="relative aspect-[16/10] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(0)">
               <img
                 id="gallery-img-0"
-                src="/images/image5.jpg"
+                src="/images/image3.jpg"
                 alt="ICMTC 2026 Satellite Challenge — 2nd Place Podium with AAST Astronomy Team"
                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300 hidden"
                 onload="showGalleryImage(0)"
@@ -481,7 +481,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
                   </svg>
                 </div>
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 01 • /images/icmtc-2026.jpg</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 01 • /images/image3.jpg</span>
                 <span class="text-xs text-slate-500 mt-1 max-w-xs">ICMTC 2026 Satellite Challenge — 2nd Place Awards Ceremony</span>
               </div>
               <label
@@ -507,8 +507,8 @@
             <div class="relative aspect-[16/10] lg:aspect-auto lg:flex-1 min-h-[220px] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(1)">
               <img
                 id="gallery-img-1"
-                src="/images/rockets-team.jpg"
-                alt="AAST Rockets Team — Propulsion Testing & Flight Telemetry"
+                src="/images/image5.jpg"
+                alt="MP Ahmed Fathy"
                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300 hidden"
                 onload="showGalleryImage(1)"
                 onerror="hideGalleryImage(1)"
@@ -519,8 +519,8 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
                   </svg>
                 </div>
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 02 • /images/rockets-team.jpg</span>
-                <span class="text-xs text-slate-500 mt-1 max-w-xs">AAST Rockets Team — Rocketry &amp; Propulsion Testing</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 02 • /images/image5.jpg</span>
+                <span class="text-xs text-slate-500 mt-1 max-w-xs">MP Ahmed Fathy"</span>
               </div>
               <label
                 for="gallery-upload-1"
@@ -545,14 +545,14 @@
             <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(2)">
               <img
                 id="gallery-img-2"
-                src="/images/icmtc-2025.jpg"
+                src="/images/image2.jpg"
                 alt="ICMTC Sat 2025 Competition — 4th Place Internationally"
                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300 hidden"
                 onload="showGalleryImage(2)"
                 onerror="hideGalleryImage(2)"
               />
               <div id="gallery-placeholder-2" class="w-full h-full photo-slot-placeholder flex flex-col items-center justify-center p-5 text-center">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 03 • /images/icmtc-2025.jpg</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 03 • /images/image2.jpg</span>
                 <span class="text-xs text-slate-500 mt-1">ICMTC 2025 International Satellite Competition</span>
               </div>
               <label
@@ -575,15 +575,15 @@
             <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(3)">
               <img
                 id="gallery-img-3"
-                src="/images/astronomy-club.jpg"
-                alt="AAST Astronomy Engineering Club — Stargazing & Campus Events"
+                src="/images/image6.jpg"
+                alt="HE Prof. Ismail ABdelghafar"
                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300 hidden"
                 onload="showGalleryImage(3)"
                 onerror="hideGalleryImage(3)"
               />
               <div id="gallery-placeholder-3" class="w-full h-full photo-slot-placeholder flex flex-col items-center justify-center p-5 text-center">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 04 • /images/astronomy-club.jpg</span>
-                <span class="text-xs text-slate-500 mt-1">Astronomy Engineering Club Leadership &amp; Observation</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 04 • /images/image6.jpg</span>
+                <span class="text-xs text-slate-500 mt-1">HE Prof. Ismail ABdelghafar</span>
               </div>
               <label
                 for="gallery-upload-3"
@@ -605,14 +605,14 @@
             <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(4)">
               <img
                 id="gallery-img-4"
-                src="/images/pcb-hardware.jpg"
+                src="/images/image4.jpg"
                 alt="KiCad Satellite PCB Design & Embedded Avionics Lab"
                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300 hidden"
                 onload="showGalleryImage(4)"
                 onerror="hideGalleryImage(4)"
               />
               <div id="gallery-placeholder-4" class="w-full h-full photo-slot-placeholder flex flex-col items-center justify-center p-5 text-center">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 05 • /images/pcb-hardware.jpg</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 05 • /images/image4.jpg</span>
                 <span class="text-xs text-slate-500 mt-1">Satellite PCB Fabrication &amp; Hardware Lab</span>
               </div>
               <label
@@ -635,15 +635,15 @@
             <div class="relative aspect-[16/9] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(5)">
               <img
                 id="gallery-img-5"
-                src="/images/robotics-mentorship.jpg"
-                alt="Robotics Education Academy — FIRST LEGO League Coaching"
+                src="/images/image3.jpg"
+                alt="ICMTC 2026"
                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300 hidden"
                 onload="showGalleryImage(5)"
                 onerror="hideGalleryImage(5)"
               />
               <div id="gallery-placeholder-5" class="w-full h-full photo-slot-placeholder flex flex-col items-center justify-center p-5 text-center">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 06 • /images/robotics-mentorship.jpg</span>
-                <span class="text-xs text-slate-500 mt-1">Robotics Education Academy &amp; FLL Team Coaching</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 06 • /images/image3.jpg</span>
+                <span class="text-xs text-slate-500 mt-1">ICMTC 2026</span>
               </div>
               <label
                 for="gallery-upload-5"
@@ -659,39 +659,6 @@
               <p class="text-xs text-slate-500 mt-0.5">Coaching student robotics &amp; innovation teams at Robotics Education Academy</p>
             </figcaption>
           </figure>
-
-          <!-- Photo Slot 7 (6 cols) -->
-          <figure class="lg:col-span-6 group bg-[#FAFBFC] border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-aerospace-600/50 transition-all flex flex-col">
-            <div class="relative aspect-[16/9] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(6)">
-              <img
-                id="gallery-img-6"
-                src="/images/saad-humanoid.jpg"
-                alt="Saad — AAST Campus AI Humanoid Guide Robot"
-                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300 hidden"
-                onload="showGalleryImage(6)"
-                onerror="hideGalleryImage(6)"
-              />
-              <div id="gallery-placeholder-6" class="w-full h-full photo-slot-placeholder flex flex-col items-center justify-center p-5 text-center">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Photo Slot 07 • /images/saad-humanoid.jpg</span>
-                <span class="text-xs text-slate-500 mt-1">"Saad" Humanoid Robot &amp; Embedded AI R&amp;D</span>
-              </div>
-              <label
-                for="gallery-upload-6"
-                onclick="event.stopPropagation()"
-                class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-white/95 text-slate-700 hover:text-aerospace-600 border border-slate-200 shadow-xs text-[11px] font-semibold cursor-pointer"
-              >
-                + Select Photo
-              </label>
-              <input id="gallery-upload-6" type="file" accept="image/*" class="hidden" onchange="previewGalleryPhoto(event, 6)" />
-            </div>
-            <figcaption class="p-4">
-              <h3 class="font-bold text-slate-900 text-sm">"Saad" Campus AI Humanoid &amp; Embedded R&amp;D</h3>
-              <p class="text-xs text-slate-500 mt-0.5">Computer Vision, Edge AI &amp; Interactive Robotics Engineering</p>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
 
     <!-- Technical Domains & Skills Grid -->
     <section id="domains" class="py-14 sm:py-20 bg-[#FAFBFC]">
